@@ -30,7 +30,7 @@ For short demos, use MP4 (H.264) or WebM, roughly 1280×720, and aim for under 5
 
 ## Deploy to GitHub Pages
 
-Push to a GitHub repository, set its default branch to `main`, and under Settings → Pages choose **GitHub Actions** as the source. The included workflow checks and builds pull requests and deploys pushes to `main`. It builds for the root of `http://alexhu.us`, so project and asset links start at `/`.
+Push to a GitHub repository, set its default branch to `main`, and under Settings → Pages choose **GitHub Actions** as the source. The included workflow checks and builds pull requests and deploys pushes to `main`. It builds for the root of `https://alexhu.us`, so project and asset links start at `/`.
 
 If the hosting URL changes, update `SITE_URL` and `BASE_PATH` in the workflow to match the public URL so links, canonical URLs, and Open Graph URLs are correct. For a custom domain on GitHub Pages, configure the domain in repository settings and point DNS to GitHub Pages according to GitHub's instructions.
 
