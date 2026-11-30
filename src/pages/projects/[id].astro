@@ -1,0 +1,11 @@
+---
+import { getCollection, render } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+import Media from '../../components/Media.astro';
+export async function getStaticPaths() { return (await getCollection('projects')).map(project => ({ params: { id: project.id }, props: { project } })); }
+const { project } = Astro.props;
+const { Content } = await render(project);
+const p = project.data;
+const base = import.meta.env.BASE_URL;
+---
+<Layout title={p.title} description={p.description}><div class="wrap detail"><a class="back" href={`${base}#projects`}>← All applications</a><p class="eyebrow">Application case study · {p.status}</p><h1>{p.title}</h1><p class="detail-intro">{p.description}</p>{p.placeholder && <p class="notice">This is an example entry. Replace its text and media with a real project.</p>}<div class="detail-links">{p.repository && <a href={p.repository}>GitHub repository</a>}{p.live && <a href={p.live}>Live application</a>}{p.writeup && <a href={p.writeup}>Technical write-up</a>}</div><div class="detail-layout"><div><section><h2>The problem</h2><p>{p.problem}</p></section><section><h2>The solution</h2><p>{p.solution}</p></section><section><h2>Visual demonstration</h2>{p.media.length ? <div class="media-list">{p.media.map(media => <figure><Media media={media}/>{media.caption && <figcaption>{media.caption}</figcaption>}</figure>)}</div> : <figure><img src={`${base}demos/placeholder.svg`} alt="Placeholder for application demonstration"/><figcaption>Replace this placeholder with screenshots or video.</figcaption></figure>}</section><section><h2>Technical implementation</h2><p>{p.implementation}</p></section><section><h2>Challenges & lessons learned</h2><p>{p.lessons}</p><Content/></section></div><aside><h3>Key features</h3><ul>{p.features.map((feature: string) => <li>{feature}</li>)}</ul>{p.technologies.length > 0 && <><h3>Technologies</h3><p>{p.technologies.join(' · ')}</p></>}</aside></div></div></Layout>

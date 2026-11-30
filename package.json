@@ -1,0 +1,1 @@
+{"name":"personal-portfolio","version":"1.0.0","private":true,"type":"module","scripts":{"dev":"astro dev","build":"astro build","preview":"astro preview","check":"astro check","lint":"astro check","test":"playwright test"},"dependencies":{"@astrojs/check":"^0.9.6","astro":"^7.4.13","typescript":"^5.9.3"},"devDependencies":{"@playwright/test":"^1.57.0"}}
