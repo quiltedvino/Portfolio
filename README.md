@@ -30,9 +30,9 @@ For short demos, use MP4 (H.264) or WebM, roughly 1280×720, and aim for under 5
 
 ## Deploy to GitHub Pages
 
-Push to a GitHub repository, set its default branch to `main`, and under Settings → Pages choose **GitHub Actions** as the source. The included workflow checks and builds pull requests and deploys pushes to `main`. It derives the base path from the repository name, including user sites named `OWNER.github.io`. To test a project path locally, run `BASE_PATH=/repository/ SITE_URL=https://OWNER.github.io npm run build` (PowerShell: `$env:BASE_PATH='/repository/'; $env:SITE_URL='https://OWNER.github.io'; npm run build`).
+Push to a GitHub repository, set its default branch to `main`, and under Settings → Pages choose **GitHub Actions** as the source. The included workflow checks and builds pull requests and deploys pushes to `main`. It builds for the root of `http://alexhu.us`, so project and asset links start at `/`.
 
-For a custom domain, configure it in GitHub Pages and point DNS to GitHub Pages according to GitHub's instructions. Update `SITE_URL` in the workflow to your `https://` domain and set `BASE_PATH` to `/` for a root domain. Configure both to match the actual public URL so canonical and Open Graph URLs are correct. GitHub Pages manages the custom domain when configured in repository settings.
+If the hosting URL changes, update `SITE_URL` and `BASE_PATH` in the workflow to match the public URL so links, canonical URLs, and Open Graph URLs are correct. For a custom domain on GitHub Pages, configure the domain in repository settings and point DNS to GitHub Pages according to GitHub's instructions.
 
 The default `https://example.com` is a local-build placeholder; configure the real origin before sharing. Add a suitable Open Graph image if desired. External Google Fonts have local system-font fallbacks.
 
