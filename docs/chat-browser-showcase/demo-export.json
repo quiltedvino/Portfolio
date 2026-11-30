@@ -1,0 +1,83 @@
+[
+  {
+    "title": "Balcony herb garden",
+    "conversation_id": "portfolio-example-herbs",
+    "create_time": 1736942400,
+    "current_node": "herbs-sunny",
+    "mapping": {
+      "root": {"id": "root", "parent": null, "children": ["herbs-question"], "message": null},
+      "herbs-question": {
+        "id": "herbs-question", "parent": "root", "children": ["herbs-sunny", "herbs-shade"],
+        "message": {
+          "id": "portfolio-example-herbs-question", "author": {"role": "user"}, "create_time": 1736942401,
+          "content": {"content_type": "text", "parts": ["Can you sketch two layouts for a small balcony herb garden, one for a sunny corner and one for shade?"]}
+        }
+      },
+      "herbs-sunny": {
+        "id": "herbs-sunny", "parent": "herbs-question", "children": [],
+        "message": {
+          "id": "portfolio-example-herbs-sunny", "author": {"role": "assistant"}, "create_time": 1736942402,
+          "content": {"content_type": "text", "parts": ["For the sunny corner, put rosemary and thyme in separate pots near the railing. Leave the inner edge clear so both pots are easy to reach."]}
+        }
+      },
+      "herbs-shade": {
+        "id": "herbs-shade", "parent": "herbs-question", "children": [],
+        "message": {
+          "id": "portfolio-example-herbs-shade", "author": {"role": "assistant"}, "create_time": 1736942403,
+          "content": {"content_type": "text", "parts": ["For the shaded corner, place a shallow planter near the brightest edge. Give parsley and chives their own pots so you can move them as the light changes. [layout]"]},
+          "metadata": {
+            "content_references": [
+              {
+                "type": "grouped_webpages", "matched_text": "[layout]", "alt": "Example layout notes",
+                "items": [{"title": "Sample balcony layout notes", "url": "https://garden.example/balcony-layout"}]
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "title": "Container setup checklist",
+    "conversation_id": "portfolio-example-containers",
+    "create_time": 1736856000,
+    "current_node": "containers-answer",
+    "mapping": {
+      "root": {"id": "root", "parent": null, "children": ["containers-question"], "message": null},
+      "containers-question": {
+        "id": "containers-question", "parent": "root", "children": ["containers-answer"],
+        "message": {
+          "id": "portfolio-example-containers-question", "author": {"role": "user"}, "create_time": 1736856001,
+          "content": {"content_type": "text", "parts": ["What should I check before filling a shallow planter with potting mix?"]}
+        }
+      },
+      "containers-answer": {
+        "id": "containers-answer", "parent": "containers-question", "children": [],
+        "message": {
+          "id": "portfolio-example-containers-answer", "author": {"role": "assistant"}, "create_time": 1736856002,
+          "content": {"content_type": "text", "parts": ["Check the drainage holes, set the container on a tray, and make sure you can reach it easily for watering."]}
+        }
+      }
+    }
+  },
+  {
+    "title": "Garden notebook template",
+    "conversation_id": "portfolio-example-notebook",
+    "create_time": 1736769600,
+    "current_node": "notebook-answer",
+    "mapping": {
+      "root": {"id": "root", "parent": null, "children": ["notebook-question"], "message": null},
+      "notebook-question": {
+        "id": "notebook-question", "parent": "root", "children": ["notebook-answer"],
+        "message": {
+          "id": "portfolio-example-notebook-question", "author": {"role": "user"}, "create_time": 1736769601,
+          "content": {"content_type": "text", "parts": ["What should I record in a weekly garden notebook?"]}
+        }
+      },
+      "notebook-answer": {
+        "id": "portfolio-example-notebook-answer", "author": {"role": "assistant"}, "create_time": 1736769602,
+        "content": {"content_type": "text", "parts": ["Record the date, light, watering, and one change you noticed. Leave a line for next week’s experiment."]}
+      }
+    }
+  }
+]

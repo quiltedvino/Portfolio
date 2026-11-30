@@ -1,0 +1,94 @@
+[
+  {
+    "title": "Basil before a long weekend",
+    "conversation_id": "portfolio-semantic-weekend-basil",
+    "create_time": 1686916800,
+    "current_node": "weekend-basil-answer",
+    "mapping": {
+      "root": {"id": "root", "parent": null, "children": ["weekend-basil-question"], "message": null},
+      "weekend-basil-question": {
+        "id": "weekend-basil-question", "parent": "root", "children": ["weekend-basil-answer"],
+        "message": {
+          "id": "portfolio-semantic-weekend-basil-question", "author": {"role": "user"}, "create_time": 1686916801,
+          "content": {"content_type": "text", "parts": ["How can I keep potted basil from drying out over a long weekend away?"]}
+        }
+      },
+      "weekend-basil-answer": {
+        "id": "weekend-basil-answer", "parent": "weekend-basil-question", "children": [],
+        "message": {
+          "id": "portfolio-semantic-weekend-basil-answer", "author": {"role": "assistant"}, "create_time": 1686916802,
+          "content": {"content_type": "text", "parts": ["Water the pot thoroughly before leaving. Move it out of the hottest afternoon sun and test a self-watering setup before the trip."]}
+        }
+      }
+    }
+  },
+  {
+    "title": "A slow-watering setup for mint",
+    "conversation_id": "portfolio-semantic-slow-watering",
+    "create_time": 1723204800,
+    "current_node": "slow-watering-answer",
+    "mapping": {
+      "root": {"id": "root", "parent": null, "children": ["slow-watering-question"], "message": null},
+      "slow-watering-question": {
+        "id": "slow-watering-question", "parent": "root", "children": ["slow-watering-answer"],
+        "message": {
+          "id": "portfolio-semantic-slow-watering-question", "author": {"role": "user"}, "create_time": 1723204801,
+          "content": {"content_type": "text", "parts": ["Could a cotton cord draw water from a jar into my mint pot while the apartment is empty?"]}
+        }
+      },
+      "slow-watering-answer": {
+        "id": "slow-watering-answer", "parent": "slow-watering-question", "children": [],
+        "message": {
+          "id": "portfolio-semantic-slow-watering-answer", "author": {"role": "assistant"}, "create_time": 1723204802,
+          "content": {"content_type": "text", "parts": ["Try a cotton wick between the reservoir and the potting mix. Set it up while you are home so you can check how quickly the soil becomes wet."]}
+        }
+      }
+    }
+  },
+  {
+    "title": "Parsley in a reservoir planter",
+    "conversation_id": "portfolio-semantic-parsley-reservoir",
+    "create_time": 1779451200,
+    "current_node": "parsley-reservoir-answer",
+    "mapping": {
+      "root": {"id": "root", "parent": null, "children": ["parsley-reservoir-question"], "message": null},
+      "parsley-reservoir-question": {
+        "id": "parsley-reservoir-question", "parent": "root", "children": ["parsley-reservoir-answer"],
+        "message": {
+          "id": "portfolio-semantic-parsley-reservoir-question", "author": {"role": "user"}, "create_time": 1779451201,
+          "content": {"content_type": "text", "parts": ["Will a reservoir planter keep parsley moist for several days without anyone home?"]}
+        }
+      },
+      "parsley-reservoir-answer": {
+        "id": "parsley-reservoir-answer", "parent": "parsley-reservoir-question", "children": [],
+        "message": {
+          "id": "portfolio-semantic-parsley-reservoir-answer", "author": {"role": "assistant"}, "create_time": 1779451202,
+          "content": {"content_type": "text", "parts": ["Test the planter for a few days to see how much water it uses. Keep the reservoir filled to the indicated level and make sure the overflow works."]}
+        }
+      }
+    }
+  },
+  {
+    "title": "Labels for a seed shelf",
+    "conversation_id": "portfolio-semantic-shelf-labels",
+    "create_time": 1739534400,
+    "current_node": "shelf-labels-answer",
+    "mapping": {
+      "root": {"id": "root", "parent": null, "children": ["shelf-labels-question"], "message": null},
+      "shelf-labels-question": {
+        "id": "shelf-labels-question", "parent": "root", "children": ["shelf-labels-answer"],
+        "message": {
+          "id": "portfolio-semantic-shelf-labels-question", "author": {"role": "user"}, "create_time": 1739534401,
+          "content": {"content_type": "text", "parts": ["What should go on a label for a packet of seeds?"]}
+        }
+      },
+      "shelf-labels-answer": {
+        "id": "shelf-labels-answer", "parent": "shelf-labels-question", "children": [],
+        "message": {
+          "id": "portfolio-semantic-shelf-labels-answer", "author": {"role": "assistant"}, "create_time": 1739534402,
+          "content": {"content_type": "text", "parts": ["Write the plant variety, purchase date, and expected sowing month. Leave room for a germination note."]}
+        }
+      }
+    }
+  }
+]

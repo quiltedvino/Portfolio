@@ -3,7 +3,7 @@ title: "Chat Browser"
 description: "A local archive for searching years of ChatGPT conversations by exact phrase or by meaning."
 status: "In development"
 placeholder: false
-featured: true
+featured: false
 problem: "A useful reply can be buried years back, and the words you remember may differ from the ones you used. Related ideas can be spread across separate conversations."
 solution: "Chat Browser imports ChatGPT exports into a SQLite archive on your computer. Text searches run against the local archive, and optional passage embeddings surface related ideas across independent chats. Each match links back to the original exchange."
 features:
@@ -21,15 +21,15 @@ technologies:
 implementation: "Django stores the original export, normalized messages, and a conversation graph in SQLite. Literal search reads current archive rows and word search uses FTS5. A background worker prepares passage vectors on request. The app stores them in SQLite and uses cosine similarity to rank passages by how closely they match the query embedding. Results link to the original message and recover its conversation path."
 lessons: "Keeping text search independent of the embedding model makes the archive searchable as soon as chats are imported. Semantic matches are easier to assess when each result shows the matched passage and opens its original context. A link to an alternate reply also needs to recover the path through the conversation."
 media:
-  - type: image
-    src: /demos/chat-browser/semantic-search.webp
-    alt: "Semantic search for keeping balcony herbs hydrated while traveling, with differently worded matches from 2023, 2026, and 2024."
-    caption: "One query finds three conversations about keeping plants watered while away, across a synthetic archive spanning 2023 to 2026."
   - type: video
     src: /demos/chat-browser/semantic-demo.mp4
     poster: /demos/chat-browser/semantic-poster.webp
     alt: "Literal search returns no matches. Switching the same query to Semantic finds related chats, and opening the 2023 result leads to a related 2026 conversation."
-    caption: "Search by meaning, open the original passage, and follow a related conversation from the transcript sidebar."
+    caption: "Watch the 21-second demo"
+  - type: image
+    src: /demos/chat-browser/semantic-search.webp
+    alt: "Semantic search for keeping balcony herbs hydrated while traveling, with differently worded matches from 2023, 2026, and 2024."
+    caption: "One query finds three conversations about keeping plants watered while away, across a synthetic archive spanning 2023 to 2026."
   - type: image
     src: /demos/chat-browser/semantic-related.webp
     alt: "A 2023 basil transcript with a sidebar linking to a parsley conversation ranked by embedding similarity."
@@ -55,4 +55,4 @@ media:
 
 In the semantic demo, the query “keep balcony herbs hydrated while traveling” has no literal match. With local Ollama embeddings, it finds discussions about basil drying out over a long weekend, a reservoir planter for parsley, and wick watering for mint. Both demos use synthetic conversations.
 
-In a local benchmark with 100,000 synthetic messages, a one-character literal search took 11.4 ms at the 95th percentile over five warm queries. The benchmark timed archive retrieval in Python and excludes browser rendering and model inference.
+In a local benchmark with 100,000 synthetic messages, 50 warm repetitions of the literal query `e` took a median of 11.5 ms (11.3–13.7 ms observed). The benchmark timed archive retrieval in Python, excluding browser rendering and model inference.
