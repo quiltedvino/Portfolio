@@ -1,7 +1,7 @@
 ---
 title: "Refrain"
 description: "A local editor for replacing lyrics in an existing song recording."
-status: "Functional local application; release status unverified"
+status: "Local build, 1.0"
 placeholder: false
 featured: false
 problem: "Changing lyrics in a recording while retaining its accompaniment, melody, and phrasing requires coordinating transcription, vocal generation, and audio mixing."
