@@ -3,7 +3,7 @@ export const site = {
   name: 'Aaron “Alex” Huus',
   title: 'Laboratory informatics & technical systems',
   description: 'Laboratory informatics, technical systems, and independent software development.',
-  email: 'aaron@alexhu.us', linkedin: '', github: 'https://github.com/quiltedvino', resume: '/documents/aaron-huus-resume.pdf',
+  email: 'aaron@alexhu.us', linkedin: 'https://www.linkedin.com/in/alex-huus-b56895403/', github: 'https://github.com/quiltedvino', resume: '/documents/aaron-huus-resume.pdf',
 };
 export const expertise = [
   { name: 'Laboratory informatics', description: 'Supporting the systems and workflows that connect laboratory work with reliable information.', items: 'LIMS · Laboratory workflows · Enterprise laboratory software · Implementation & configuration · Production support' },
