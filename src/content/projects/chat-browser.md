@@ -3,7 +3,7 @@ title: "Chat Browser"
 description: "A local archive for searching years of ChatGPT conversations by exact phrase or by meaning."
 status: "In development"
 placeholder: false
-featured: false
+featured: true
 problem: "A useful reply can be buried years back, and the words you remember may differ from the ones you used. Related ideas can be spread across separate conversations."
 solution: "Chat Browser imports ChatGPT exports into a SQLite archive on your computer. Text searches run against the local archive, and optional passage embeddings surface related ideas across independent chats. Each match links back to the original exchange."
 features:
