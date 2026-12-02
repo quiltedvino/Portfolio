@@ -37,8 +37,8 @@ media:
   - type: video
     src: /demos/rocksmith-harmony/blues-overlay.mp4
     poster: /demos/rocksmith-harmony/blues-overlay-poster.webp
-    alt: "The Harmony overlay highlights the current chord and advances the bar counter across two rows of six measures during live Rocksmith gameplay."
-    caption: "A 12-bar blues passage from the Beatles’ ‘Can’t Buy Me Love’ in Rocksmith 2014 Remastered, with in-game audio."
+    alt: "Harmony’s song map highlights the solo and cues the next chorus above two rows of six measures. A moving marker tracks the active chord during Rocksmith gameplay."
+    caption: "The updated Harmony overlay follows the 12-bar blues solo in the Beatles’ ‘Can’t Buy Me Love’, with in-game audio."
 ---
 
 The desktop demo uses repository test fixtures with synthetic chart notes and chord scores. The app generates the reports from those cached inputs. Normal analysis reads and transcribes the recording in a supported package. The chord labels and key are estimates.
