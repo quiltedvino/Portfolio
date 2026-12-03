@@ -1,16 +1,16 @@
 ---
 title: "Rocksmith Harmony"
-description: "A Windows companion that turns supported Rocksmith song packages into chord reports and shows the progression during play."
+description: "Learn how a song fits together while you play Rocksmith. Follow the chords, see where you are in the form, and know what’s coming next."
 status: "Local Windows build (0.1.0)"
 placeholder: false
 featured: false
-problem: "Rocksmith charts show what to play on a selected instrument. A player who wants to follow the accompaniment also needs to know the current chord, where it changes, and how it fits into the song."
-solution: "Rocksmith Harmony estimates chords before play using the instrument charts and full recording in a supported song package. Players can read the saved progression as a text report or register a complete timeline for the in-game overlay."
+problem: "Rocksmith’s note highway tells you which note to play next. Following those notes can still leave you wondering what chord you’re playing over, how the verse is built, and when that progression comes back."
+solution: "Rocksmith Harmony gives players the kind of cues they might hear from a bandmate in rehearsal. A whole-song map names the sections and previews their chord patterns. While you play, the current chord, the next change, and the upcoming section help you connect the notes on the highway to the song’s form."
 features:
-  - "Queue supported single-song PC DLC or custom DLC packages from files or folders and generate a report for each song."
-  - "Review chords by measure, estimated key, and recognized patterns such as blues cycles and recurring chord loops."
-  - "Adjust the chart weight and regenerate results from cached chart and audio evidence."
-  - "On the supported September 2022 Windows build of Rocksmith 2014 Remastered, see the current chord, next distinct chord, and nearby measures in a game-synced overlay."
+  - "Scan the whole-song map to see the order of verses, choruses, solos, and other sections, along with short previews of their chord patterns."
+  - "See the pattern in the section you’re playing and the chord that leads into the next section."
+  - "Follow the current chord, upcoming change, and position within a recognized blues cycle as the song plays."
+  - "Review a saved chord report with the section order, rehearsal notes, and chords by measure."
 technologies:
   - "C# and Windows Forms"
   - "Python and PyTorch"
@@ -18,27 +18,19 @@ technologies:
   - "F# and .NET"
   - "vgmstream"
   - "C++, Win32, and RSMods"
-implementation: "A C# desktop app runs a Python analyzer. A read-only F# reader extracts chart and recording data, vgmstream decodes the audio, and the pretrained BTC model supplies chord scores. The analyzer aligns the chart and audio evidence on the song clock and saves a versioned JSON timeline. The Win32 RSMods overlay reads verified timelines and selects what to display using the game's playback position."
-lessons: "An instrument chart can have gaps during rests and give an incomplete picture of the accompaniment. Combining chart and recording evidence helps cover those gaps. Caching those inputs separately lets players adjust their relative weight without extracting or transcribing again. Using the game's clock lets the overlay follow seeks and practice loops."
+implementation: "A C# desktop app runs a Python analyzer. A read-only F# reader extracts chart and recording data, vgmstream decodes the audio, and the pretrained BTC model supplies chord scores. The analyzer combines those scores with the instrument charts and builds a song map on the same timeline. A Win32 RSMods overlay follows the game clock on the supported September 2022 Windows build of Rocksmith 2014 Remastered."
+lessons: "A short cue such as ‘12-bar blues in C’ gives a player a pattern to remember. The measure strip supplies the timing they need while playing. Both views use the same timeline so they stay in step during seeks and practice repeats."
 media:
   - type: image
-    src: /demos/rocksmith-harmony/screenshot-01.webp
-    alt: "Rocksmith Harmony's desktop window with its title-bar icon and three synthetic song packages marked Generated."
-    caption: "The updated portable Windows app after generating three sample reports."
-  - type: image
-    src: /demos/rocksmith-harmony/screenshot-02.webp
-    alt: "The generated blues report lists C major, detected blues cycles, verse and chorus times, and chords by measure."
-    caption: "A saved text report from the synthetic blues sample."
-  - type: video
-    src: /demos/rocksmith-harmony/demo.mp4
-    poster: /demos/rocksmith-harmony/poster.webp
-    alt: "The desktop app generates reports for three queued samples, then opens a blues report and scrolls to the chord-by-measure table."
-    caption: "Desktop workflow using synthetic chart notes and cached sample chord scores."
+    src: /demos/rocksmith-harmony/blues-overlay-poster.webp
+    alt: "The song map at left highlights the Can’t Buy Me Love solo and previews the next chorus. The chord grid at right shows bar 9 of the 12-bar blues."
   - type: video
     src: /demos/rocksmith-harmony/blues-overlay.mp4
     poster: /demos/rocksmith-harmony/blues-overlay-poster.webp
-    alt: "Harmony’s song map highlights the solo and cues the next chorus above two rows of six measures. A moving marker tracks the active chord during Rocksmith gameplay."
-    caption: "The updated Harmony overlay follows the 12-bar blues solo in the Beatles’ ‘Can’t Buy Me Love’, with in-game audio."
+    alt: "The 12-bar grid follows the end of the solo while the song map cues the chorus and highlights it as it begins."
+    caption: "Follow the 12-bar blues solo in C through its return to the chorus in the Beatles’ ‘Can’t Buy Me Love’."
 ---
 
-The desktop demo uses repository test fixtures with synthetic chart notes and chord scores. The app generates the reports from those cached inputs. Normal analysis reads and transcribes the recording in a supported package. The chord labels and key are estimates.
+In *Can’t Buy Me Love*, the map shows the same blues form in earlier verses and in the solo. During the solo, Harmony cues the chorus entrance on C. Once the chorus arrives, the map highlights it and previews the return to 12-bar blues in the next verse. A player can use that sequence to remember where the solo fits and hear how the part they’re playing relates to the progression.
+
+Harmony estimates the chords and key from the charts and recording.
