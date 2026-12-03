@@ -37,7 +37,7 @@ media:
     alt: "Initial Setup showing original and replacement lyrics side by side in the Fetch project."
     caption: "Review and match a whole-song lyric rewrite."
   - type: image
-    src: /demos/refrain/fetch-phrase.webp
+    src: /demos/refrain/fetch-phrase.png
     alt: "Phrase editor showing the original and replacement words and timing for a single Fetch passage."
     caption: "Refine a single phrase and its performance settings."
   - type: image
