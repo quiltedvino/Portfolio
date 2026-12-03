@@ -33,29 +33,22 @@ media:
     alt: "The full-song review plays a saved mix while the current replacement phrase advances."
     caption: "A 30-second excerpt from a saved full-song mix, with audio."
   - type: image
-    src: /demos/refrain/matched-passages.webp
-    alt: "Matched Twinkle phrases with a replacement lyric beside each original line."
-    caption: "Match a whole-song rewrite, then review the proposed phrase boundaries and lyrics."
+    src: /demos/refrain/fetch-setup.webp
+    alt: "Initial Setup showing original and replacement lyrics side by side in the Fetch project."
+    caption: "Review and match a whole-song lyric rewrite."
   - type: image
-    src: /demos/refrain/performance-mode.webp
-    alt: "Performance mode setup showing a vocal waveform, count-in, and headphone cue options."
-    caption: "A guided session helps record a song one phrase at a time."
+    src: /demos/refrain/fetch-phrase.webp
+    alt: "Phrase editor showing the original and replacement words and timing for a single Fetch passage."
+    caption: "Refine a single phrase and its performance settings."
   - type: image
-    src: /demos/refrain/phrase-editor.webp
-    alt: "Refrain phrase editor showing source tracks, timed Twinkle lyrics, and a replacement passage about bubbles in tea."
-    caption: "Editing a passage using the repository's licensed Twinkle example."
+    src: /demos/refrain/fetch-listening.webp
+    alt: "Listening room showing Fetch phrase 11, take 220, with original vocal, microphone, and generated-vocal waveforms overlaid."
+    caption: "Compare a saved performance against the original vocal."
   - type: image
-    src: /demos/refrain/listening-room.webp
-    alt: "Listening room with generated vocal and full-song players, take selection, level controls, and WAV export."
-    caption: "Compare a saved performance and adjust passage levels."
-  - type: image
-    src: /demos/refrain/song-setup.webp
-    alt: "Whole-song lyric setup showing the original Twinkle phrases and a field for replacement lyrics."
-    caption: "Whole-song setup pairs source phrases with a replacement lyric draft."
-  - type: image
-    src: /demos/refrain/editor-welcome.webp
-    alt: "Refrain welcome screen with a control to choose a recording."
-    caption: "The local editor starts with a recording import."
+    src: /demos/refrain/fetch-performance.webp
+    alt: "Performance mode showing the next unsaved Fetch phrase and its reference waveform while the microphone opens."
+    caption: "Performance mode skips saved phrases and continues at the next passage."
+
 ---
 
 A user imports a recording, copies and edits the transcription in Initial Setup, and matches the rewrite to timed phrases. The phrase editor lets them refine a single line, join adjacent lines, choose a vocal method, and audition a result. AI-sung vocals are available, but the creator's experience favors recording the new words for a more natural result.
@@ -64,4 +57,4 @@ Performance mode extends that recording workflow across a song. The singer can l
 
 The Listening room brings the iteration together: compare performances and processing stages, select a take for the mix, generate variations, remove unwanted versions, or shift or silence a selected piece of generated vocal. Full-song review plays the assembled mix alongside the lyrics and lets the listener mark phrases for regeneration or a new performance.
 
-Inference and project audio remain local. English lyrics with a clear lead melody are the best-tested case; transcription, timing, and vocal quality vary with the recording. The Twinkle screenshots use the synthetic house voice where a generated candidate is shown.
+Inference and project audio remain local. English lyrics with a clear lead melody are the best-tested case; transcription, timing, and vocal quality vary with the recording.
