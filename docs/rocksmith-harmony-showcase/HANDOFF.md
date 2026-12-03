@@ -4,12 +4,12 @@ Rocksmith Harmony helps players connect the notes on Rocksmith’s highway to th
 
 ## Copy into Astro
 
-Use `rocksmith-harmony` as the project slug. Keep the entry's `/demos/rocksmith-harmony/` paths when copying the media. Use `blues-overlay-poster.webp` as the project-card image and the poster for the lead video. The entry puts that still and the clip first so the chord map is visible before playback.
+Use `rocksmith-harmony` as the project slug. Keep the entry's `/demos/rocksmith-harmony/` paths when copying the media. Use `blues-overlay-poster.webp` as the project-card image and the poster for the lead video.
 
 | Package file | Portfolio destination | Use |
 | --- | --- | --- |
 | `project.md` | `src/content/projects/rocksmith-harmony.md` | Project entry with the requested frontmatter |
-| `media/blues-overlay-poster.webp` | `public/demos/rocksmith-harmony/blues-overlay-poster.webp` | Project card, first image, and gameplay poster |
+| `media/blues-overlay-poster.webp` | `public/demos/rocksmith-harmony/blues-overlay-poster.webp` | Project card and gameplay poster |
 | `media/blues-overlay.mp4` | `public/demos/rocksmith-harmony/blues-overlay.mp4` | Lead 10-second gameplay clip with Rocksmith audio |
 | `media/screenshot-01.webp` | `public/demos/rocksmith-harmony/screenshot-01.webp` | Optional desktop queue image |
 | `media/screenshot-02.webp` | `public/demos/rocksmith-harmony/screenshot-02.webp` | Optional image of the generated blues report |
