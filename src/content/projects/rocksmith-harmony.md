@@ -21,9 +21,6 @@ technologies:
 implementation: "A C# desktop app runs a Python analyzer. A read-only F# reader extracts chart and recording data, vgmstream decodes the audio, and the pretrained BTC model supplies chord scores. The analyzer combines those scores with the instrument charts and builds a song map on the same timeline. A Win32 RSMods overlay follows the game clock on the supported September 2022 Windows build of Rocksmith 2014 Remastered."
 lessons: "A short cue such as ‘12-bar blues in C’ gives a player a pattern to remember. The measure strip supplies the timing they need while playing. Both views use the same timeline so they stay in step during seeks and practice repeats."
 media:
-  - type: image
-    src: /demos/rocksmith-harmony/blues-overlay-poster.webp
-    alt: "The song map at left highlights the Can’t Buy Me Love solo and previews the next chorus. The chord grid at right shows bar 9 of the 12-bar blues."
   - type: video
     src: /demos/rocksmith-harmony/blues-overlay.mp4
     poster: /demos/rocksmith-harmony/blues-overlay-poster.webp
